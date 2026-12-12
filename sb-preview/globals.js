@@ -2,6 +2,8 @@ import "../_browser-chunks/chunk-IMSF75WX.js";
 
 // src/preview/globals/globals.ts
 var globalsNameReferenceMap = {
+  // Deprecated: only for user and addon code that still imports it. Remove in Storybook 12, together
+  // with the dependency in package.json.
   "@storybook/global": "__STORYBOOK_MODULE_GLOBAL__",
   "storybook/test": "__STORYBOOK_MODULE_TEST__",
   "storybook/actions": "__STORYBOOK_MODULE_ACTIONS__",

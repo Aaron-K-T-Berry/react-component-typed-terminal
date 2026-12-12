@@ -1,0 +1,200 @@
+{
+  "v": 0,
+  "components": {
+    "terminalline": {
+      "id": "terminalline",
+      "path": "./src/TerminalLine.stories.tsx",
+      "name": "TerminalLine",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "TerminalLine",
+        "definedInFile": "src/index.tsx",
+        "actualName": "TerminalLine",
+        "exportName": "TerminalLine",
+        "props": {
+          "promptText": {
+            "required": true,
+            "tsType": {
+              "name": "string"
+            },
+            "description": ""
+          },
+          "hidden": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false",
+              "computed": false
+            }
+          },
+          "typedJsProps": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "TypedOptions | {}",
+              "elements": [
+                {
+                  "name": "TypedOptions"
+                },
+                {
+                  "name": "signature",
+                  "type": "object",
+                  "raw": "{}",
+                  "signature": {
+                    "properties": []
+                  }
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}",
+              "computed": false
+            }
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "terminalline--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <TerminalLine\n    hidden={false}\n    promptText=\"user@local:~ $\"\n    typedJsProps={{\n      strings: [\n        \"ls -a ./some-folder-1\" +\n          \"\\n\" +\n          [\n            \"file1\",\n            \"file2\",\n            \"file3\",\n            \"file4\",\n            \"file5\",\n            \"file6\",\n            \"file7\",\n            \"file8\",\n          ].join(\"\\n\"),\n      ],\n      loop: false,\n      typeSpeed: 40,\n      showCursor: false,\n    }}\n  />\n);"
+        }
+      ],
+      "import": "import { TerminalLine } from 'react-component-typed-terminal';"
+    },
+    "typedterminal": {
+      "id": "typedterminal",
+      "path": "./src/TypedTerminal.stories.tsx",
+      "name": "TypedTerminal",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "TypedTerminal",
+        "definedInFile": "src/index.tsx",
+        "actualName": "TypedTerminal",
+        "exportName": "TypedTerminal",
+        "props": {
+          "title": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"Typed Terminal\"",
+              "computed": false
+            }
+          },
+          "terminalData": {
+            "required": false,
+            "tsType": {
+              "name": "Array",
+              "elements": [
+                {
+                  "name": "signature",
+                  "type": "object",
+                  "raw": "{ command: string; results: string[] }",
+                  "signature": {
+                    "properties": [
+                      {
+                        "key": "command",
+                        "value": {
+                          "name": "string",
+                          "required": true
+                        }
+                      },
+                      {
+                        "key": "results",
+                        "value": {
+                          "name": "Array",
+                          "elements": [
+                            {
+                              "name": "string"
+                            }
+                          ],
+                          "raw": "string[]",
+                          "required": true
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "raw": "{ command: string; results: string[] }[]"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]",
+              "computed": false
+            }
+          },
+          "promptText": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"user@local:~ $\"",
+              "computed": false
+            }
+          },
+          "typedJsProps": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "TypedOptions | {}",
+              "elements": [
+                {
+                  "name": "TypedOptions"
+                },
+                {
+                  "name": "signature",
+                  "type": "object",
+                  "raw": "{}",
+                  "signature": {
+                    "properties": []
+                  }
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}",
+              "computed": false
+            }
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "typedterminal--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <TypedTerminal\n    title=\"Typed Terminal\"\n    promptText=\"user@local:~ $\"\n    typedJsProps={{}}\n    terminalData={[\n      {\n        command: \"ls -a ./folder-1\",\n        results: [\"file 1\", \"file 2\", \"file 3\", \"file 4\"],\n      },\n    ]}\n  />\n);"
+        },
+        {
+          "id": "typedterminal--multiple-commands",
+          "name": "Multiple Commands",
+          "snippet": "const MultipleCommands = () => (\n  <TypedTerminal\n    title=\"Typed Terminal\"\n    promptText=\"user@local:~ $\"\n    typedJsProps={{}}\n    terminalData={[\n      {\n        command: \"^200ls -a ./folder-1\",\n        results: [\"file 1\", \"file 2\"],\n      },\n      {\n        command: \"^200ls -a ./folder-2\",\n        results: [\"file 1\", \"file 2\"],\n      },\n      {\n        command: \"^200ls -a ./folder-3\",\n        results: [\"file 1\", \"file 2\"],\n      },\n      {\n        command: \"^200ls -a ./folder-4\",\n        results: [\"file 1\", \"file 2\"],\n      },\n    ]}\n  />\n);"
+        },
+        {
+          "id": "typedterminal--typed-formatting",
+          "name": "Typed Formatting",
+          "snippet": "const TypedFormatting = () => (\n  <TypedTerminal\n    title=\"Typed Terminal\"\n    promptText=\"user@local:~ $\"\n    typedJsProps={{}}\n    terminalData={[\n      {\n        command: \"^100ls -a ./slow-folder\",\n        results: [\n          \"^50file 1\",\n          \"^100file 2\",\n          \"^200file 3\",\n          \"^400file 4\",\n          \"^800file 5\",\n          \"^1600file 6\",\n        ],\n      },\n    ]}\n  />\n);"
+        }
+      ],
+      "import": "import { TypedTerminal } from 'react-component-typed-terminal';"
+    }
+  },
+  "meta": {
+    "docgen": "react-docgen",
+    "durationMs": 348
+  }
+}
