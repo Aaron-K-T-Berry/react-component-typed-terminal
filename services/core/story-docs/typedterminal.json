@@ -1,0 +1,151 @@
+{
+  "components": {
+    "typedterminal": {
+      "id": "typedterminal",
+      "name": "TypedTerminal",
+      "path": "./src/TypedTerminal.stories.tsx",
+      "import": "import { TypedTerminal } from 'react-component-typed-terminal';",
+      "stories": {
+        "typedterminal--basic": {
+          "id": "typedterminal--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <TypedTerminal\n    title=\"Typed Terminal\"\n    promptText=\"user@local:~ $\"\n    typedJsProps={{}}\n    terminalData={[\n      {\n        command: \"ls -a ./folder-1\",\n        results: [\"file 1\", \"file 2\", \"file 3\", \"file 4\"],\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <TypedTerminal",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Typed Terminal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "promptText",
+              "text": "\n    promptText=\"user@local:~ $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "typedJsProps",
+              "text": "\n    typedJsProps={{}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "terminalData",
+              "text": "\n    terminalData={[\n      {\n        command: \"ls -a ./folder-1\",\n        results: [\"file 1\", \"file 2\", \"file 3\", \"file 4\"],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "promptText",
+                "typedJsProps",
+                "terminalData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "typedterminal--multiple-commands": {
+          "id": "typedterminal--multiple-commands",
+          "name": "Multiple Commands",
+          "snippet": "const MultipleCommands = () => (\n  <TypedTerminal\n    title=\"Typed Terminal\"\n    promptText=\"user@local:~ $\"\n    typedJsProps={{}}\n    terminalData={[\n      {\n        command: \"^200ls -a ./folder-1\",\n        results: [\"file 1\", \"file 2\"],\n      },\n      {\n        command: \"^200ls -a ./folder-2\",\n        results: [\"file 1\", \"file 2\"],\n      },\n      {\n        command: \"^200ls -a ./folder-3\",\n        results: [\"file 1\", \"file 2\"],\n      },\n      {\n        command: \"^200ls -a ./folder-4\",\n        results: [\"file 1\", \"file 2\"],\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const MultipleCommands = () => (\n  <TypedTerminal",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Typed Terminal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "promptText",
+              "text": "\n    promptText=\"user@local:~ $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "typedJsProps",
+              "text": "\n    typedJsProps={{}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "terminalData",
+              "text": "\n    terminalData={[\n      {\n        command: \"^200ls -a ./folder-1\",\n        results: [\"file 1\", \"file 2\"],\n      },\n      {\n        command: \"^200ls -a ./folder-2\",\n        results: [\"file 1\", \"file 2\"],\n      },\n      {\n        command: \"^200ls -a ./folder-3\",\n        results: [\"file 1\", \"file 2\"],\n      },\n      {\n        command: \"^200ls -a ./folder-4\",\n        results: [\"file 1\", \"file 2\"],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "promptText",
+                "typedJsProps",
+                "terminalData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "typedterminal--typed-formatting": {
+          "id": "typedterminal--typed-formatting",
+          "name": "Typed Formatting",
+          "snippet": "const TypedFormatting = () => (\n  <TypedTerminal\n    title=\"Typed Terminal\"\n    promptText=\"user@local:~ $\"\n    typedJsProps={{}}\n    terminalData={[\n      {\n        command: \"^100ls -a ./slow-folder\",\n        results: [\n          \"^50file 1\",\n          \"^100file 2\",\n          \"^200file 3\",\n          \"^400file 4\",\n          \"^800file 5\",\n          \"^1600file 6\",\n        ],\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const TypedFormatting = () => (\n  <TypedTerminal",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Typed Terminal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "promptText",
+              "text": "\n    promptText=\"user@local:~ $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "typedJsProps",
+              "text": "\n    typedJsProps={{}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "terminalData",
+              "text": "\n    terminalData={[\n      {\n        command: \"^100ls -a ./slow-folder\",\n        results: [\n          \"^50file 1\",\n          \"^100file 2\",\n          \"^200file 3\",\n          \"^400file 4\",\n          \"^800file 5\",\n          \"^1600file 6\",\n        ],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "promptText",
+                "typedJsProps",
+                "terminalData"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

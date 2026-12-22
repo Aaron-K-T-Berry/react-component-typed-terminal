@@ -625,14 +625,9 @@
 </header>
 <main>
   <div class="wrap">
-    <div class="note info" style="margin-bottom: 16px;">
-            <strong>Tip:</strong> You are using <code>react-docgen</code> (the default). Generation took <strong>0.2s</strong>. For higher quality prop types, consider switching to <code>react-docgen-typescript</code> in your <code>main.ts</code>:
-            <pre><code>typescript: {
-  reactDocgen: 'react-docgen-typescript',
-}</code></pre>
-            Note: <code>react-docgen-typescript</code> can be slower. If performance is acceptable for your project, it generally produces better results.
-            <a href="https://storybook.js.org/docs/api/main-config/main-config-typescript#reactdocgen" target="_blank">Learn more</a>
-          </div>
+    <div class="note ok" style="margin-bottom: 16px;">
+              Using <code>react-component-meta</code>. Generation took <strong>0.0s</strong>.
+            </div>
     <h2 class="section-title">Components</h2>
     <div class="grid" role="list">
       
@@ -686,7 +681,7 @@
         <div class="panel panel-props">
           <div class="note ok">
             <div class="row">
-              <span class="ex-name">Prop types <small>(react-docgen)</small></span>
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
               <span class="badge ok">3 prop types</span>
             </div>
             <pre><code>Component: src/index.tsx::TerminalLine</code></pre>
@@ -695,7 +690,7 @@
 
 promptText: string
 
-typedJsProps?: TypedOptions | {} = {}</code></pre>
+typedJsProps?: TypedOptions | {} | undefined = {}</code></pre>
           </div>
         </div>
     
@@ -800,18 +795,18 @@ typedJsProps?: TypedOptions | {} = {}</code></pre>
         <div class="panel panel-props">
           <div class="note ok">
             <div class="row">
-              <span class="ex-name">Prop types <small>(react-docgen)</small></span>
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
               <span class="badge ok">4 prop types</span>
             </div>
             <pre><code>Component: src/index.tsx::TypedTerminal</code></pre>
             <pre><code>Props:</code></pre>
             <pre><code>promptText?: string = &quot;user@local:~ $&quot;
 
-terminalData?: { command: string; results: string[] }[] = []
+terminalData?: { command: string; results: string[]; }[] = []
 
 title?: string = &quot;Typed Terminal&quot;
 
-typedJsProps?: TypedOptions | {} = {}</code></pre>
+typedJsProps?: TypedOptions | {} | undefined = {}</code></pre>
           </div>
         </div>
     

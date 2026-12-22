@@ -1,0 +1,160 @@
+{
+  "components": {
+    "typedterminal": {
+      "id": "typedterminal",
+      "path": "./src/TypedTerminal.stories.tsx",
+      "name": "TypedTerminal",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TypedTerminal",
+        "exportName": "TypedTerminal",
+        "filePath": "src/index.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"Typed Terminal\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/index.tsx"
+              }
+            ]
+          },
+          "terminalData": {
+            "name": "terminalData",
+            "required": false,
+            "type": {
+              "name": "{ command: string; results: string[]; }[]",
+              "element": {
+                "name": "{ command: string; results: string[]; }"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/index.tsx"
+              }
+            ]
+          },
+          "promptText": {
+            "name": "promptText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"user@local:~ $\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/index.tsx"
+              }
+            ]
+          },
+          "typedJsProps": {
+            "name": "typedJsProps",
+            "required": false,
+            "type": {
+              "name": "TypedOptions | {} | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/index.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Typed Terminal\""
+            }
+          }
+        },
+        "terminalData": {
+          "name": "terminalData",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "{ command: string; results: string[]; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ command: string; results: string[]; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ command: string; results: string[]; }[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "promptText": {
+          "name": "promptText",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"user@local:~ $\""
+            }
+          }
+        },
+        "typedJsProps": {
+          "name": "typedJsProps",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TypedOptions | {} | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "TypedOptions | {} | undefined"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

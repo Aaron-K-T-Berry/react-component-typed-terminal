@@ -1,0 +1,52 @@
+{
+  "components": {
+    "terminalline": {
+      "id": "terminalline",
+      "name": "TerminalLine",
+      "path": "./src/TerminalLine.stories.tsx",
+      "import": "import { TerminalLine } from 'react-component-typed-terminal';",
+      "stories": {
+        "terminalline--basic": {
+          "id": "terminalline--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <TerminalLine\n    hidden={false}\n    promptText=\"user@local:~ $\"\n    typedJsProps={{\n      strings: [\n        \"ls -a ./some-folder-1\" +\n          \"\\n\" +\n          [\n            \"file1\",\n            \"file2\",\n            \"file3\",\n            \"file4\",\n            \"file5\",\n            \"file6\",\n            \"file7\",\n            \"file8\",\n          ].join(\"\\n\"),\n      ],\n      loop: false,\n      typeSpeed: 40,\n      showCursor: false,\n    }}\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <TerminalLine",
+            {
+              "kind": "attr",
+              "arg": "hidden",
+              "text": "\n    hidden={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "promptText",
+              "text": "\n    promptText=\"user@local:~ $\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "typedJsProps",
+              "text": "\n    typedJsProps={{\n      strings: [\n        \"ls -a ./some-folder-1\" +\n          \"\\n\" +\n          [\n            \"file1\",\n            \"file2\",\n            \"file3\",\n            \"file4\",\n            \"file5\",\n            \"file6\",\n            \"file7\",\n            \"file8\",\n          ].join(\"\\n\"),\n      ],\n      loop: false,\n      typeSpeed: 40,\n      showCursor: false,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hidden",
+                "promptText",
+                "typedJsProps"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

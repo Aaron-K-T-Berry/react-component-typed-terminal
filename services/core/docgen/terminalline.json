@@ -1,0 +1,114 @@
+{
+  "components": {
+    "terminalline": {
+      "id": "terminalline",
+      "path": "./src/TerminalLine.stories.tsx",
+      "name": "TerminalLine",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TerminalLine",
+        "exportName": "TerminalLine",
+        "filePath": "src/index.tsx",
+        "props": {
+          "promptText": {
+            "name": "promptText",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/index.tsx"
+              }
+            ]
+          },
+          "hidden": {
+            "name": "hidden",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/index.tsx"
+              }
+            ]
+          },
+          "typedJsProps": {
+            "name": "typedJsProps",
+            "required": false,
+            "type": {
+              "name": "TypedOptions | {} | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/index.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "promptText": {
+          "name": "promptText",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hidden": {
+          "name": "hidden",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "typedJsProps": {
+          "name": "typedJsProps",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TypedOptions | {} | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "TypedOptions | {} | undefined"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}
