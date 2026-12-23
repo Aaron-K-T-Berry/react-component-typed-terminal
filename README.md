@@ -12,6 +12,8 @@ You can interact with the component on the following storybook site [here](https
 pnpm add react-component-typed-terminal
 ```
 
+Version 2 requires React 19.3+ and typed.js 3. For React 18, use version 1.
+
 ## Usage
 
 You can import and use the component in your react app.

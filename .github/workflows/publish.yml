@@ -11,10 +11,12 @@ concurrency:
 
 permissions:
   contents: write
+  # npm trusted publishing: npm accepts this job's OIDC identity instead of a token
+  id-token: write
 
 jobs:
   release:
-    # Dependabot cannot access repository secrets (e.g. NPM_TOKEN)
+    # Dependabot merges are not released: dependency bumps need no new version
     if: github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
@@ -39,5 +41,4 @@ jobs:
       - name: Release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: pnpm run publish
